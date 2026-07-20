@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Parallel suite" thread-count="6" parallel="tests">
+
+    <listeners>
+		<listener class-name="extentReporterPack.ExtentReportListner" />
+	</listeners>
+<test name="ChromeTest">
+  
+<parameter name="Browser" value="Chrome"/>
+   <classes>
+         <class name="testScenario.SnipBackLogin.SnipBackLogin_Test">
+				<methods>
+					<include name="NormalLogin()" />
+					<include name="SignIn_InValidEmail()" />
+					<include name="SignIn_InValidPassword()" />
+				</methods>
+			</class>
+          
+     </classes>
+</test>
+
+<test name="FirefoxTest">
+  
+<parameter name="Browser" value="Firefox"/>
+   <classes>
+         <class name="testScenario.SnipBackLogin.SnipBackLogin_Test">
+				<methods>
+					<include name="NormalLogin()" />
+					<include name="SignIn_InValidEmail()" />
+					<include name="SignIn_InValidPassword()" />
+				</methods>
+			</class>
+          
+     </classes>
+</test>
+
+
+</suite>
+
+

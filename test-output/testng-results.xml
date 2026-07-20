@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="12" total="18" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-19T18:12:41 IST" name="Parallel suite" finished-at="2026-07-19T18:14:29 IST" duration-ms="108493">
+    <groups>
+    </groups>
+    <test started-at="2026-07-19T18:12:41 IST" name="ChromeTest" finished-at="2026-07-19T18:14:13 IST" duration-ms="92245">
+      <class name="testScenario.SnipBackLogin.SnipBackLogin_Test">
+        <test-method is-config="true" signature="initializeDriver(java.lang.String)[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:12:41 IST" name="initializeDriver" finished-at="2026-07-19T18:12:52 IST" duration-ms="10915" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeDriver -->
+        <test-method signature="NormalLogin()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:12:52 IST" name="NormalLogin" finished-at="2026-07-19T18:13:13 IST" duration-ms="21374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NormalLogin -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:13:13 IST" name="closeDriver" finished-at="2026-07-19T18:13:14 IST" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+        <test-method is-config="true" signature="initializeDriver(java.lang.String)[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:13:14 IST" name="initializeDriver" finished-at="2026-07-19T18:13:22 IST" duration-ms="8852" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeDriver -->
+        <test-method signature="SignIn_InValidEmail()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:13:22 IST" name="SignIn_InValidEmail" finished-at="2026-07-19T18:13:44 IST" duration-ms="21555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignIn_InValidEmail -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:13:44 IST" name="closeDriver" finished-at="2026-07-19T18:13:44 IST" duration-ms="290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+        <test-method is-config="true" signature="initializeDriver(java.lang.String)[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:13:44 IST" name="initializeDriver" finished-at="2026-07-19T18:13:51 IST" duration-ms="7106" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeDriver -->
+        <test-method signature="SignIn_InValidPassword()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:13:51 IST" name="SignIn_InValidPassword" finished-at="2026-07-19T18:14:13 IST" duration-ms="21406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignIn_InValidPassword -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@36ebc363]" started-at="2026-07-19T18:14:13 IST" name="closeDriver" finished-at="2026-07-19T18:14:13 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- testScenario.SnipBackLogin.SnipBackLogin_Test -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-07-19T18:12:41 IST" name="FirefoxTest" finished-at="2026-07-19T18:14:29 IST" duration-ms="108493">
+      <class name="testScenario.SnipBackLogin.SnipBackLogin_Test">
+        <test-method is-config="true" signature="initializeDriver(java.lang.String)[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:12:41 IST" name="initializeDriver" finished-at="2026-07-19T18:12:55 IST" duration-ms="13726" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeDriver -->
+        <test-method signature="NormalLogin()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:12:55 IST" name="NormalLogin" finished-at="2026-07-19T18:13:16 IST" duration-ms="21370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NormalLogin -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:13:16 IST" name="closeDriver" finished-at="2026-07-19T18:13:17 IST" duration-ms="1316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+        <test-method is-config="true" signature="initializeDriver(java.lang.String)[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:13:17 IST" name="initializeDriver" finished-at="2026-07-19T18:13:28 IST" duration-ms="10887" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeDriver -->
+        <test-method signature="SignIn_InValidEmail()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:13:28 IST" name="SignIn_InValidEmail" finished-at="2026-07-19T18:13:50 IST" duration-ms="21481" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignIn_InValidEmail -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:13:50 IST" name="closeDriver" finished-at="2026-07-19T18:13:51 IST" duration-ms="1101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+        <test-method is-config="true" signature="initializeDriver(java.lang.String)[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:13:51 IST" name="initializeDriver" finished-at="2026-07-19T18:14:08 IST" duration-ms="16880" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeDriver -->
+        <test-method signature="SignIn_InValidPassword()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:14:08 IST" name="SignIn_InValidPassword" finished-at="2026-07-19T18:14:29 IST" duration-ms="20906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignIn_InValidPassword -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:testScenario.SnipBackLogin.SnipBackLogin_Test@17f7cd29]" started-at="2026-07-19T18:14:29 IST" name="closeDriver" finished-at="2026-07-19T18:14:29 IST" duration-ms="783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- testScenario.SnipBackLogin.SnipBackLogin_Test -->
+    </test> <!-- FirefoxTest -->
+  </suite> <!-- Parallel suite -->
+</testng-results>
